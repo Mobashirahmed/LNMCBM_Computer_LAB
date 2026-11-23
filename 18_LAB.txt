@@ -1,0 +1,53 @@
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc userArray.c -o userArray
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\userArray
+Enter the number of elements of an array: 5
+Enter the elements of array
+23 43 54 12 36
+User 1D Array
+23 43 54 12 36  
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc userArray.c -o userArray
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\userArray                 
+8
+35 62 17 29 24 31 47 67
+35 62 17 29 24 31 47 67 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc userArray.c -o userArray
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\userArray
+6
+47 53 59 60 41 49
+a[0] -> 47
+a[1] -> 53
+a[2] -> 59
+a[3] -> 60
+a[4] -> 41
+a[5] -> 49
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc userArray.c -o userArray
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\userArray                 
+5
+32 64 51 27 74
+a[0] = 32
+a[1] = 64
+a[2] = 51
+a[3] = 27
+a[4] = 74
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc arrayAddition.c -o arrayAddition
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\arrayAddition
+Enter the number of elements of an Array: 5
+Enter the elements of first array
+23 41 36 54 67
+Enter the elements of another array
+47 65 48 55 31
+Sum of arrays
+70 106 84 109 98 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc arrayAddition.c -o arrayAddition
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\arrayAddition                     
+5
+23 41 36 54 67
+47 65 48 55 31
+70 106 84 109 98 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc maxmin.c -o maxmin              
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\maxmin       
+5
+34 -54 68 -93 0
+Maximum value is 68
+Minimum value is -93
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> exit

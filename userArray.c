@@ -3,23 +3,27 @@
 
 int main()
 {
-    int i;
+    int i, N;
     // Declaring the Array
-    int arr[5];
+    int a[50];
     // clrscr();
 
-    printf("Enter the five elements of array\n");
+    // printf("Enter the number of elements of an array: ");
+    scanf("%d", &N);
     // Accepting the Array elements
-    for(i=0; i<5; i++)
+    // printf("Enter the elements of array\n");
+    for(i=0; i<N; i++)
     {
-        scanf("%d", &arr[i]);
+        scanf("%d", &a[i]);
     }
 
-    printf("Printing the elements of Array\n");
     // Printing the Array elements
-    for(i=0; i<5; i++)
+    // printf("User 1D Array\n");
+    for(i=0; i<N; i++)
     {
-        printf("%d ", arr[i]);
+        printf("a[%d] = %d\n", i, a[i]);
+        // printf("a[%d] -> %d\n", i, a[i]);
+        // printf("%d ", a[i]);
     }
 
     getch();
