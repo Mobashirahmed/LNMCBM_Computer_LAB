@@ -1,0 +1,51 @@
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc oddEvenArray.c -o oddEvenArray
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\oddEvenArray
+5
+45 63 88 76 90
+EVEN
+88 76 90 
+ODD
+45 63 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\oddEvenArray
+8
+63 12 14 26 89 17 19 0
+EVEN
+12 14 26 
+ODD
+63 89 17 19 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\oddEvenArray
+6
+19 0 52 27 0 34
+EVEN
+52 34 
+ODD
+19 27 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc searching.c -o searching
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\searching                                
+5                                                                                                              
+78 96 12 34 87
+Enter element to search: 34
+Element is found at index 3
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\searching
+5
+35 56 24 18 74
+Enter element to search: 64
+Element NOT Found!!
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc copyArray.c -o copyArray
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\copyArray
+5
+12 49 35 64 25
+12 49 35 64 25 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc sorting.c -o sorting    
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\sorting  
+5
+13 2 47 89 63
+Sorted Array
+2 13 47 63 89 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc sorting.c -o sorting
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\sorting               
+5
+78 13 17 9 67
+Sorted Array
+78 67 17 13 9 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> exit
