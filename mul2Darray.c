@@ -7,7 +7,7 @@ int main()
     int a[2][3], b[3][2], c[2][2];
     // clrscr();
 
-    printf("Enter elements in 1st array\n");
+    printf("Enter elements in 1st 2X3 array\n");
     for(i=0; i<2; i++)
     {
         for(j=0; j<3; j++)
@@ -15,7 +15,7 @@ int main()
             scanf("%d", &a[i][j]);
         }
     }
-    printf("Enter elements in 2nd array\n");
+    printf("Enter elements in 2nd 3X2 array\n");
     for(i=0; i<3; i++)
     {
         for(j=0; j<2; j++)
