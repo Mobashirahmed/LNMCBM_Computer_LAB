@@ -1,0 +1,42 @@
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc oddEvenFunction.c -o oddEvenFunction
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\oddEvenFunction                       
+Enter a number: 17
+17 is Odd.
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\oddEvenFunction
+Enter a number: -6
+-6 is Even.
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc largestFunction.c -o largestFunction
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\largestFunction
+Enter three numbers
+12 13 14
+14 is largest.
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\largestFunction
+Enter three numbers
+90 -64 107
+107 is largest.
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc FunctionalCalculator.c -o FunctionalCalculator
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\FunctionalCalculator                     
+Enter a operator: +
+Enter two numbers: 8 8
+16.00
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\FunctionalCalculator
+Enter a operator: -
+Enter two numbers: 17 8
+9.00
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\FunctionalCalculator
+Enter a operator: *
+Enter two numbers: 19 7
+133.00
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\FunctionalCalculator                     
+Enter a operator: /
+Enter two numbers: 21 3
+7.00
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\FunctionalCalculator
+Enter a operator: /
+Enter two numbers: 18 0
+Error! Division by zero.
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\FunctionalCalculator
+Enter a operator: )
+Enter two numbers: 67 12
+Invalid operator.
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> exit
