@@ -1,0 +1,67 @@
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc digitSumFunction.c -o digitSumFunction 
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\digitSumFunction
+Enter a number: 1234
+
+Sum of its digit = 10
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\digitSumFunction
+Enter a number: -44
+
+Sum of its digit = -8
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc factorialFunction.c -o factorialFunction      
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\factorialFunction   
+Enter a number: 4
+
+Factorial of 4 is 24
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\factorialFunction
+Enter a number: 3
+
+Factorial of 3 is 6
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\factorialFunction
+Enter a number: 1
+
+Factorial of 1 is 1
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\factorialFunction
+Enter a number: 0
+
+Factorial of 0 is 1
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\factorialFunction
+Enter a number: -4
+
+Factorial of -4 is 1
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc factorialFunction.c -o factorialFunction
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\factorialFunction                        
+Enter a number: -4
+
+Factorial of -4 is not possible.
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> gcc powerFunction.c -o powerFunction       
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\powerFunction    
+Enter the value of m and n
+2 4
+
+2 to the power of 4 is 16
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\powerFunction
+Enter the value of m and n
+-7 2
+
+-7 to the power of 2 is 49
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\powerFunction
+Enter the value of m and n
+-5 3
+
+-5 to the power of 3 is -125
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\powerFunction
+Enter the value of m and n
+0 3
+
+0 to the power of 3 is 0
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\powerFunction
+Enter the value of m and n
+2 -2
+
+Error! power is NEGATIVE
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> .\powerFunction
+Enter the value of m and n
+0 -3
+
+Error! power is NEGATIVE
+PS D:\LN Mishra collage BCA\SemesterOne\BCA-106 Lab on C\practical notes\class lab> exit
